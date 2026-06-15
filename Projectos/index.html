@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Loja de Viagens</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="../src/output.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2/dist/tailwind.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-gray-200">
+    <header class="w-full bg-gray-300 flex justify-between px-10 py-4 mx-auto">
+      <div>
+        <i class="bi bi-geo-alt-fill"></i>
+        <span>Logo</span>
+      </div>
+      <nav>
+        <span> <i class="bi bi-search"></i></span>
+      </nav>
+    </header>
+    <section
+      class="w-full h-full bg-[url('../Projectos/Assets/london-1.png')] bg-no-repeat bg-center bg-cover bg-red-400 grid items-center p-24"
+    >
+      <div class="h-80 bg-white">
+        <div class="grid grid-cols-3">
+          <button
+            class="flex gap-4 justify-center bg-red-400 p-3 text-white font-sans text-lg"
+          >
+            <i class="bi bi-airplane-fill"></i> Flight
+          </button>
+          <button
+            class="flex gap-4 justify-center bg-black p-3 text-white font-sans text-lg"
+          >
+            <i class="bi bi-house-door"></i> Hotel
+          </button>
+          <button
+            class="flex gap-4 justify-center bg-black p-3 text-white font-sans text-lg"
+          >
+            <i class="bi bi-car-front-fill"></i>Rental
+          </button>
+        </div>
+        <div class="grid grid-cols-2 px-6 py-10 gap-6">
+          <p class="col-span-full text-lg">Travel the world with us</p>
+          <div>
+            <label for="from" class="block">From</label>
+            <select
+              name="from"
+              id="from"
+              class="w-full p-2 border border-gray-400"
+            >
+              <option value="Mozambique">Mozambique</option>
+              <option value="Nigeria">Nigeria</option>
+              <option value="Portugal">Portugal</option>
+            </select>
+          </div>
+          <div>
+            <label for="to" class="block">To</label>
+            <select name="to" id="to" class="w-full p-2 border border-gray-400">
+              <option value="Mozambique">Mozambique</option>
+              <option value="Nigeria">Nigeria</option>
+              <option value="Portugal">Portugal</option>
+            </select>
+          </div>
+
+          <button class="bg-gray-400 p-2 text-white w-[50]">
+            Search and files dates
+          </button>
+        </div>
+      </div>
+    </section>
+    <main class="px-40 py-4">
+      <section class="py-4">
+        <p class="mb-4">Good Offers Right Now</p>
+        <span> Up to 50% discount</span>
+        <div class="grid grid-cols-2 gap-4">
+          <div class="relative cursor-pointer">
+            <img src="Assets/cinqueterre 1.png" alt="CinqueTerre" />
+            <span class="absolute left-4 bottom-4 text-white">
+              Cinque Terre</span
+            >
+          </div>
+          <div class="grid grid-cols-2 gap-4">
+            <div class="relative cursor-pointer">
+              <img src="Assets/newyork 1.png" alt="newyork" />
+              <span class="absolute left-4 bottom-4 text-white">NewYork</span>
+            </div>
+            <div class="relative cursor-pointer">
+              <img src="Assets/pisa 1.png " alt="pisa" />
+              <span class="absolute left-4 bottom-4 text-white">Pisa</span>
+            </div>
+            <div class="relative cursor-pointer self-end"">
+              <img
+                src="Assets/sanfran 1.png"
+                alt="sanfrancisco"
+            
+              />
+              <span class="absolute left-4 bottom-4 text-white"
+                >San Franscisco</span
+              >
+            </div>
+            <div class="relative cursor-pointer self-end">
+              <img src="Assets/paris 1.png " alt="paris"  />
+              <span class="absolute left-4 bottom-4 text-white"> Paris</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="py-4">
+        <p class="mb-4">Explore Nature</p>
+        <span>Travel With us and see nature at its finest.</span>
+        <div class="grid grid-cols-2 gap-4">
+          <div class="grid">
+            <div class="cursor-pointer">
+              <img src="Assets/ocean 1.png" alt="Ocean" />
+            </div>
+            <div class="bg-white p-4 pb-6">
+              <h1 class="text-lg mb-2">West Coast Norway</h1>
+              <span class="text-gray-300 mb-4">Roundtrip from $79</span>
+
+              <p class="mb-4">
+                Present tincidunt see tell us retrum sed vitae justo
+              </p>
+              <a href="#"> Buy Tickets</a>
+            </div>
+          </div>
+          <div class="grid">
+            <div class="cursor-pointer">
+              <img src="Assets/mountains 1.png" alt="mountains" />
+            </div>
+            <div class="bg-white p-4 pb-6">
+              <h1 class="text-lg mb-2">Mountains, Austria</h1>
+              <span class="text-gray-300 mb-4">One-way from $39</span>
+
+              <p class="mb-4">
+                Present tincidunt see tell us retrum sed vitae justo
+              </p>
+              <a href="#"> Buy Tickets</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="grid gap-3 bg-gray-400 px-2 py-4">
+        <h1 class="text-lg text-white">Get the best offers first!</h1>
+        <p class="text-gray-300">Join our newsletter</p>
+        <form
+          action="
+        "
+          class="flex flex-col gap-2"
+        >
+          <label for="email" class="text-gray-300 block">E-mail</label>
+          <input
+            type="text"
+            placeholder="Your E-mail address"
+            class="bg-white w-full text-gray-200 p-2"
+          />
+          <button class="text-white bg-red-300 px-4 py-2  w-max mt-2">
+            Subscribe
+          </button>
+        </form>
+      </section>
+    </main>
+    <footer class="px-40 py-4 grid gap-2">
+      <h1 class="text-xl">Contact</h1>
+      <p>Let us book your next trip!</p>
+
+      <ul class="grid gap-2">
+        <li class="flex gap-2">
+          <i class="bi bi-geo-alt-fill"></i>Chicago, US
+        </li>
+        <li class="flex gap-2">
+          <i class="bi bi-telephone-fill"></i>Phone: +00151515
+        </li>
+        <li class="flex gap-2">
+          <i class="bi bi-envelope-fill"></i>Email:TripDreams@gmail.com
+        </li>
+      </ul>
+      <form action="" class="grid gap-2">
+        <input type="text" name="name" id="name" placeholder="Name" class="p-2 bg-white text-gray-300"/>
+        <input type="email" name="email" id="email" placeholder="E-mail"  class="p-2 bg-white text-gray-300" />
+        <textarea name="message" id="message" placeholder="Message"  class="p-2 bg-white text-gray-300 h-20"></textarea>
+        <button class="text-white bg-black w-max px-4 py-2 uppercase">Send Message</button>
+      </form>
+      <div class="grid justify-center  gap-2">
+        <p class="text-center">Find US On</p>
+        <div class="flex gap-2 justify-center" >
+          <i class="bi bi-facebook"></i>
+          <i class="bi bi-instagram"></i> 
+          <i class="bi bi-snapchat"></i>
+          <i class="bi bi-pinterest"></i>
+          <i class="bi bi-twitter-x"></i>
+          <i class="bi bi-linkedin"></i>
+        </div>
+        <p>2026 feito por Avelino Sumbane</p>
+      </div>
+    </footer>
+  </body>
+</html>
